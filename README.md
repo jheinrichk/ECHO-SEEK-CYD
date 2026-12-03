@@ -1,8 +1,21 @@
 # ECHO//SEEK: Atlas of Lost Lights
 
-A family adventure and arcade game designed for the ESP32 Cheap Yellow Display (CYD).
+A family adventure and arcade game for the ESP32 CYD and Waveshare WS28 touchscreen boards.
+
+![ECHO//SEEK — The Clockwork Coast gameplay](book3_screens.png)
 
 I originally developed ECHO//SEEK for my daughter and me to play together, combining real-world hide-and-seek with an illustrated virtual adventure. The idea was to encourage exploration, creative problem solving and cooperation while experimenting with the capabilities of two inexpensive touchscreen boards.
+
+## Download v1.3
+
+Both downloads contain the complete three-book adventure, firmware and microSD assets.
+
+| Edition | Complete package |
+| --- | --- |
+| CYD · 16 GB microSD | [Download CYD (67.4 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.3/ECHOSEEK_Books_1_2_3_v13_CYD_Complete.zip) |
+| Waveshare WS28 · 16 GB microSD | [Download WS28 (124.2 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.3/ECHOSEEK_Books_1_2_3_v13_WS28.zip) |
+
+[Release notes](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/tag/v1.3)
 
 ## Gameplay
 
@@ -32,6 +45,8 @@ Use Arduino IDE 2.x and the Espressif ESP32 board package. For CYD, select ESP32
 
 Flash the matching sketch to each board and copy its SD_CARD_ROOT/ECHOSEEK folder to the root of each FAT32 card.
 
-Firmware archives and screenshots are not yet uploaded.
+## Gameplay gallery
 
-Version 1.3 · CYD edition
+![Arcade games, puzzles, menus and map exploration](graphics_v10.png)
+
+Version 1.3 · CYD and WS28 editions
