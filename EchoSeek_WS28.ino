@@ -1,4 +1,4 @@
-// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.3.0 (Books I, II and III)
+// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.3.1 (Books I, II and III)
 // The build for the Waveshare ESP32-S3-Touch-LCD-2.8 (V1 with the CST328 touch chip, V2 with the CST3530).
 // Flash the same sketch to both boards. Each one asks who holds it on first start.
 // The CYD (ESP32-2432S028R) has a package of its own. A board of this build and a CYD can play together
