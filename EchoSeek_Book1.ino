@@ -1,4 +1,4 @@
-// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.3.0 (Books I, II and III)
+// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.3.1 (Books I, II and III)
 // A cooperative hide-and-seek adventure for two ESP32-2432S028R boards ("CYD").
 // Flash the same sketch to both boards. Each one asks who holds it on first start.
 //
