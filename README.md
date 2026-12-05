@@ -46,7 +46,7 @@ Tap the pencil icon when your partner is connected to pause both games and open 
 
 Three books, 18 episodes and 39 arcade games include illustrated dialogue, 18 explorable maps, different environments, music, sound effects and saved progress. Activities include Echo Current, Light Tunnel, Atlas Cipher, Echo Finder, Tide Catch, Flight Trace, Lantern Shoal, Frost Tunnel, Rope Dash and Thaw Crystal Run. In Thaw Crystal Run, two players maneuver their skimmers across the same marsh collecting crystals and avoiding hazards.
 
-Poopy Diaper Bear, an uninvited visitor, occasionally interrupts map exploration with humorous encounters and special arcade challenges. Version 1.4 introduces eight animated sighting scenes, four escape scenes and additional dialogue and encouragement from Dad throughout all three books, including German vocabulary. Choose Harper Mode, Regular, Tactical or custom menu colors.
+Version 1.4 introduces new animated scenes and additional dialogue and encouragement from Dad throughout all three books, including German vocabulary. Choose Harper Mode, Regular, Tactical or custom menu colors.
 
 ## Hardware editions
 
