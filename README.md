@@ -1,59 +1,87 @@
 # ECHO//SEEK: Atlas of Lost Lights
 
-A family adventure and arcade game for the ESP32 CYD and Waveshare WS28 touchscreen boards.
+A family adventure and wireless multiplayer game for ESP32 CYD and Waveshare WS28 touchscreen boards. Play together on two handheld devices or explore the entire adventure on one.
 
-![ECHO//SEEK — The Clockwork Coast gameplay](book3_screens.png)
+![Lantern Shoal in Book III: The Clockwork Coast](screenshots/07-lantern-shoal.png)
 
-I originally developed ECHO//SEEK for my daughter and me to play together, combining real-world hide-and-seek with an illustrated virtual adventure. The idea was to encourage exploration, creative problem solving and cooperation while experimenting with the capabilities of two inexpensive touchscreen boards.
+I originally developed ECHO//SEEK for my daughter and me to play together. It combines actual hide and seek, illustrated storytelling, cooperative exploration, puzzles, arcade games and creative messaging. The idea is to encourage curiosity, clever problem solving and cooperation while exploring the gaming and wireless capabilities of inexpensive ESP32 boards.
 
-## Download v1.3
+## Download v1.4
 
-Both downloads contain the complete three-book adventure, firmware and microSD assets.
+Both editions include Books I, II and III, the complete Arduino sketch folder, all required header files, microSD content and setup instructions.
 
 | Edition | Complete package |
 | --- | --- |
-| CYD · 16 GB microSD | [Download CYD (67.4 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.3/ECHOSEEK_Books_1_2_3_v13_CYD_Complete.zip) |
-| Waveshare WS28 · 16 GB microSD | [Download WS28 (124.2 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.3/ECHOSEEK_Books_1_2_3_v13_WS28.zip) |
+| CYD · 16 GB microSD | [Download CYD (73.6 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.4/ECHOSEEK_Books_1_2_3_v14_CYD_Complete.zip) |
+| Waveshare WS28 · 16 GB microSD | [Download WS28 (126.0 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v1.4/ECHOSEEK_Books_1_2_3_v14_WS28.zip) |
 
-[Release notes](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/tag/v1.3)
+[Release notes](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/tag/v1.4)
 
-## Gameplay
+## Gameplay modes
 
-- Physical RF hide-and-seek and virtual map exploration
-- Illustrated adventures, puzzles and stylus-controlled arcade games
-- Solo and wireless cooperative play using ESP-NOW
-- Music, sound effects and saved progress on microSD
+| Mode | What you can do |
+| --- | --- |
+| Story adventure | Explore 18 episodes across three books, read illustrated story cards, solve puzzles and discover characters. Two players can navigate the same maps, share collectibles, operate switches together and progress through the story and its challenges. |
+| Signal Hunt | Physical hide and seek using the radio signal between nearby devices. One player hides, the other follows signal strength clues and enters the code displayed on the hider's device. Adjustable difficulty, hide time and hunt duration. Direct radio connection only. |
+| Shadow Grid | Competitive virtual hide and seek. One player is the Hunter and the other the Ghost in a tactical grid. Use scanning, cameras, locks, decoys, vents and dashes to outsmart your opponent. |
+| Arcade | 39 arcade games across the three books, with unlockable replay and best scores. Some games share a synchronized playfield while others run on separate screens with a shared goal. |
+| Play Solo | Complete every episode on a single device, explore maps, solve puzzles and play arcade games. Echo Finder replaces the physical hunt when playing alone. |
+
+### Drawing messages
+
+Tap the pencil icon when your partner is connected to pause both games and open a drawing canvas. Draw or write a note using seven colors, an eraser and a clear tool. Send the picture manually or let it send when the 30 second drawing timer expires. Both players see the picture for 15 seconds, a BMP copy is saved on each microSD card and gameplay resumes where it stopped. The drawing feature works during the story, maps, arcade games and hunts.
+
+### Play together
+
+- Direct wireless pairing via ESP-NOW without a router or internet connection. CYD and WS28 can play together with matching v1.4 firmware and card content.
+- Optional internet multiplayer on two WS28 boards using Wi-Fi and a shared MQTT broker. Story adventures, arcade games, drawing messages and Shadow Grid can be played remotely. Physical Signal Hunt requires the direct link.
+- Each player has their own device, character, controls and screen. Story invitations, shared objectives, synchronized game states and the ability to sit out and rejoin make cooperative play flexible.
+- Single player progression is supported without a partner or internet connection.
 
 ## The adventure
-
-The CYD edition spans three books and 18 episodes:
 
 - Book I: The Compass That Hummed
 - Book II: The Forest That Forgot
 - Book III: The Clockwork Coast
 
+Three books, 18 episodes and 39 arcade games include illustrated dialogue, 18 explorable maps, different environments, music, sound effects and saved progress. Activities include Echo Current, Light Tunnel, Atlas Cipher, Echo Finder, Tide Catch, Flight Trace, Lantern Shoal, Frost Tunnel, Rope Dash and Thaw Crystal Run. In Thaw Crystal Run, two players maneuver their skimmers across the same marsh collecting crystals and avoiding hazards.
+
+Poopy Diaper Bear, an uninvited visitor, occasionally interrupts map exploration with humorous encounters and special arcade challenges. Version 1.4 introduces eight animated sighting scenes, four escape scenes and additional dialogue and encouragement from Dad throughout all three books, including German vocabulary. Choose Harper Mode, Regular, Tactical or custom menu colors.
+
 ## Hardware editions
 
-Both v1.3 editions include all three books, 18 episodes and 39 arcade games. Each uses a 16 GB FAT32 microSD card.
+| Hardware | Features |
+| --- | --- |
+| CYD | ESP32-2432S028R, 2.8 inch resistive touchscreen, 16 GB FAT32 microSD, ESP-NOW direct multiplayer. |
+| WS28 | Waveshare ESP32-S3-Touch-LCD-2.8 (V1 or V2, not 2.8B or 2.8C), 16 GB FAT32 microSD, enhanced graphics, 16 bit audio, ESP-NOW and optional internet multiplayer. |
 
-- CYD: ESP32-2432S028R, resistive touchscreen, ESP-NOW multiplayer.
-- WS28: Waveshare ESP32-S3-Touch-LCD-2.8 (V1 or V2, not 2.8B or 2.8C), enhanced graphics, 16-bit audio and optional internet multiplayer via MQTT. Direct multiplayer is compatible with CYD v1.3.
+A speaker is needed for sound. A single board is sufficient for solo play; two boards are needed for multiplayer.
 
 ## Arduino sketches
 
-- [CYD — EchoSeek_Book1.ino](EchoSeek_Book1.ino)
-- [WS28 — EchoSeek_WS28.ino](EchoSeek_WS28.ino)
+- [CYD: EchoSeek_Book1.ino](EchoSeek_Book1.ino)
+- [WS28: EchoSeek_WS28.ino](EchoSeek_WS28.ino)
 
-These are the v1.3 entry-point sketches for all three books, available for direct viewing or download. To compile and play, use the complete matching ZIP package above, which contains the required header files and microSD assets.
+These are the v1.4 entry point sketches for all three books. The individual INO files are available for viewing or download. Use the complete matching ZIP to compile because the supporting header files and microSD assets are required.
 
 ## Installation
 
-Use Arduino IDE 2.x and the Espressif ESP32 board package. For CYD, select ESP32 Dev Module, Huge APP partition and TFT_eSPI 2.5.43. For WS28, select ESP32S3 Dev Module, USB CDC On Boot enabled, 16MB flash, 16M Flash (3MB APP/9.9MB FATFS) and OPI PSRAM. No display library is required for WS28.
-
-Flash the matching sketch to each board and copy its SD_CARD_ROOT/ECHOSEEK folder to the root of each FAT32 card.
+1. Extract the ZIP for your hardware and read `README_START_HERE.txt` (WS28 also includes `GAME_GUIDE.txt`).
+2. Open the sketch in its complete `ARDUINO` subfolder using Arduino IDE 2.x with the Espressif ESP32 board package.
+3. CYD: select ESP32 Dev Module, Huge APP partition and TFT_eSPI 2.5.43. WS28: select ESP32S3 Dev Module, USB CDC On Boot enabled, 16MB flash, 16M Flash (3MB APP/9.9MB FATFS) and OPI PSRAM. No display library is required for WS28.
+4. Copy `SD_CARD_ROOT/ECHOSEEK` to the root of each 16 GB FAT32 microSD card. Retain existing saves and drawings when upgrading.
+5. Flash both devices with v1.4 when playing together, select a player on each and pair them under Settings > Partner. For solo play select Play Solo.
 
 ## Gameplay gallery
 
-![Arcade games, puzzles, menus and map exploration](graphics_v10.png)
+| Ready to Play | Book III Library | Dad on a Story Card |
+| --- | --- | --- |
+| ![Ready to Play](screenshots/01-ready-to-play.png) | ![Book III Library](screenshots/02-book-iii-library.png) | ![Dad on a Story Card](screenshots/03-dad-on-a-story-card.png) |
+| Tide Catch | Frost Tunnel | Flight Trace |
+| ![Tide Catch](screenshots/04-tide-catch.png) | ![Frost Tunnel](screenshots/05-frost-tunnel.png) | ![Flight Trace](screenshots/06-flight-trace.png) |
+| Lantern Shoal | Thaw Crystal Run | Four Skies Tunnel |
+| ![Lantern Shoal](screenshots/07-lantern-shoal.png) | ![Thaw Crystal Run](screenshots/08-thaw-crystal-run.png) | ![Four Skies Tunnel](screenshots/09-four-skies-tunnel.png) |
+| Light Catch | Rope Dash | Explore the Map |
+| ![Light Catch](screenshots/10-light-catch.png) | ![Rope Dash](screenshots/11-rope-dash.png) | ![Explore the Map](screenshots/12-explore-the-map.png) |
 
-Version 1.3 · CYD and WS28 editions
+Version 1.4 · CYD and WS28 editions

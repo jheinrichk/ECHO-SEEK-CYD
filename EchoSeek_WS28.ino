@@ -1,4 +1,4 @@
-// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.3.1 (Books I, II and III)
+// ECHO//SEEK - THE ATLAS OF LOST LIGHTS            version 1.4.0 (Books I, II and III)
 // The build for the Waveshare ESP32-S3-Touch-LCD-2.8 (V1 with the CST328 touch chip, V2 with the CST3530).
 // Flash the same sketch to both boards. Each one asks who holds it on first start.
 // The CYD (ESP32-2432S028R) has a package of its own. A board of this build and a CYD can play together
@@ -24,6 +24,7 @@
 //         arcade_book2.h, art_book2.h, art_b2x.h   the seven arcade engines of Book II and their pictures
 //         arcade_thaw.h, art_book3.h   Book III: THAW CRYSTAL RUN and the pictures of The Clockwork Coast
 //         bear.h, art_bear.h, art_bear2.h   the bear encounters: dialogue, four games, the list of sightings
+//         dad.h        Dad's words for Harper when she wins (v1.4)
 //         book1_map.h  the maps of the three books: rooms, keys, blocks, plates, characters, static
 //         art_arcade.h, art_tiles.h, art_cipher.h   pictures from the Book I graphics package
 //         app.h        menus, settings, invitations, the online link screen, main loop
