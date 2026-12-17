@@ -6,7 +6,19 @@ A family adventure and wireless multiplayer game for ESP32 CYD and Waveshare WS2
 
 I originally developed ECHO//SEEK for my daughter and me to play together. It combines actual hide and seek, illustrated storytelling, cooperative exploration, puzzles, arcade games and creative messaging. The idea is to encourage curiosity, clever problem solving and cooperation while exploring the gaming and wireless capabilities of inexpensive ESP32 boards.
 
-## Download v1.4
+## WS28 v2.4.0 — Books I–VI
+
+The WS28 entry-point sketch has been updated to version 2.4.0. The complete v2.4 release package is not yet published on GitHub. The CYD edition remains at v1.4 until its matching update is available.
+
+- Six books, 36 episodes and 48 arcade games, with German voice dialogue.
+- Draw Together: simultaneous drawing on both devices, eight drawing tools including the eraser, per-player undo, consensual clearing and saving to microSD.
+- Online drawings can also be archived as PNG files on the Windows broker PC.
+- Wi-Fi setup directly on the board, animated connection and reconnection screens, automatic resumption after a lost link and book-specific arcade victory screens.
+- Automatic idle shutdown with saved progress, except during physical hide and seek.
+
+The [WS28 v2.4.0 sketch](EchoSeek_WS28.ino) requires the matching complete v2.4 Arduino folder and SD card contents. Do not compile it with the older v1.4 package. The documentation and downloads below describe the legacy v1.4 release until the complete new release is published.
+
+## Download v1.4 (legacy release)
 
 Both editions include Books I, II and III, the complete Arduino sketch folder, all required header files, microSD content and setup instructions.
 
@@ -62,7 +74,7 @@ A speaker is needed for sound. A single board is sufficient for solo play; two b
 - [CYD: EchoSeek_Book1.ino](EchoSeek_Book1.ino)
 - [WS28: EchoSeek_WS28.ino](EchoSeek_WS28.ino)
 
-These are the v1.4 entry point sketches for all three books. The individual INO files are available for viewing or download. Use the complete matching ZIP to compile because the supporting header files and microSD assets are required.
+The CYD entry point remains v1.4; the WS28 entry point is now v2.4.0. The individual INO files are available for viewing or download. Use the complete matching version of the Arduino folder and microSD assets to compile and play.
 
 ## Installation
 
@@ -84,4 +96,4 @@ These are the v1.4 entry point sketches for all three books. The individual INO 
 | Light Catch | Rope Dash | Explore the Map |
 | ![Light Catch](screenshots/10-light-catch.png) | ![Rope Dash](screenshots/11-rope-dash.png) | ![Explore the Map](screenshots/12-explore-the-map.png) |
 
-Version 1.4 · CYD and WS28 editions
+Legacy gallery: version 1.4 · CYD and WS28 editions
