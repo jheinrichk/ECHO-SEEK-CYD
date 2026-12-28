@@ -16,13 +16,13 @@
 //         ui.h         skins, buttons, drawing               sprites.h, portraits.h  pictures
 //         hunt.h       SIGNAL HUNT (real-world hide and seek)
 //         grid.h       SHADOW GRID (virtual hide and seek)
-//         sd_content.h SD card and CARD test screen          book1.h, book1_arcade.h  the episodes of the six books from SD
+//         sd_content.h SD card and CARD test screen          book1.h, book1_arcade.h  the episodes of the nine books from SD
 //         arcade_core.h, arcade_current.h, arcade_tunnel.h   the two Book I arcade engines (the tunnel: the whole scene turns, v1.7)
 //         arcade_book2.h, art_book2.h, art_b2x.h   the seven arcade engines of Book II and their pictures
 //         arcade_thaw.h, art_book3.h   Book III: THAW CRYSTAL RUN and the pictures of The Clockwork Coast
 //         bear.h, art_bear.h, art_bear2.h   the bear encounters: dialogue, four games, the list of sightings, the family (v1.6)
 //         dad.h        Dad's words for Harper when she wins (v1.4)
-//         book1_map.h  the maps of the six books: rooms, keys, blocks, plates, characters, foes, wands (v1.5)
+//         book1_map.h  the maps of the nine books: rooms, keys, blocks, plates, characters, foes, wands (v1.5)
 //         map_font.h   the larger letters of the maps (v1.5)
 //         atlas.h      the Atlas of Lost Lights: the goal that runs through all the books (v1.5)
 //         art_arcade.h, art_tiles.h, art_cipher.h   pictures from the Book I graphics package: objects, backdrops
@@ -42,6 +42,11 @@
 #include "canvas.h"       // v2.4: DRAW TOGETHER, one sheet for two
 #include "app.h"
 #include "idle.h"         // v2.4: a board that nobody touches switches itself off
+#include "crash.h"        // v2.8: the report of a restart that nobody asked for
+
+// v2.8: the game loop had the default stack of 8,192 bytes. Counted on the compiled sketch its deepest way
+// (a game draws its backdrop while a song is opened on the card) needs about 5,000. This gives it room to spare.
+SET_LOOP_TASK_STACK_SIZE(12 * 1024);
 
 static void splash() {
   uiBg();
@@ -65,7 +70,8 @@ void setup() {
   themeApply();
   // The CYD SD connector uses its own VSPI bus (GPIO 18/19/23/5).
   // A missing or unreadable card never blocks the original game.
-  sdContentBegin();
+  sdContentBeginAtStart();      // v2.13.1
+  crashBegin();                               // v2.8: was the last restart a fault? Then the card gets the report (crash.h)
   bookBegin();
   if (!audioBegin()) Serial.println("audio: DAC did not start");
   splash();
@@ -78,6 +84,8 @@ void setup() {
 }
 
 void loop() {
+  audioHush(huntHushNow());      // v2.8: a hider's board is silent until the round is over (hunt.h, audio.h)
+  crashTick();     // v2.8: once a second a note of where the game is, for a restart report (crash.h)
   linkTick();      // radio in and out
   touchPoll();
   soundUpdate();
