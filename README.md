@@ -6,6 +6,8 @@ A family adventure and wireless multiplayer game for ESP32 CYD and Waveshare WS2
 
 I originally developed ECHO//SEEK for my daughter and me to play together. It combines actual hide and seek, illustrated storytelling, cooperative exploration, puzzles, arcade games and creative messaging. The idea is to encourage curiosity, clever problem solving and cooperation while exploring the gaming and wireless capabilities of inexpensive ESP32 boards.
 
+Created by Johannes Kohler.
+
 ## Version 2.13.1 | Books I–IX
 
 ECHO//SEEK now includes the complete nine book adventure, from the first Compass episode to the final homecoming. Both hardware editions have matching v2.13.1 source and complete microSD content.
@@ -20,16 +22,14 @@ ECHO//SEEK now includes the complete nine book adventure, from the first Compass
 - 140 songs on each complete microSD card, including original themes and credited arrangements; WS28 includes 16 bit audio as well as the 8 bit set.
 - Improved SD card and music status, startup retries and automatic recovery from interrupted music playback.
 
-The included build notes report successful compiles with ESP32 board packages 3.3.13 and 4.0.0 and PC model tests for both boards. Physical hardware testing of this specific package has not been performed in those notes.
-
 ## Download v2.13.1
 
-Download the complete package for your board. Each includes the correct Arduino sketch folder, all supporting files, full microSD content and installation notes.
+Download the complete package for your board. Each includes the correct Arduino sketch folder, all supporting files, full microSD content and player guides and installation instructions.
 
 | Edition | Complete package |
 | --- | --- |
-| CYD · ESP32-2432S028R | [Download CYD (78.7 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v2.13.1/ECHOSEEK_Books_1_to_9_v2131_CYD_Complete.zip) |
-| Waveshare WS28 · ESP32-S3-Touch-LCD-2.8 | [Download WS28 (386.3 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v2.13.1/ECHOSEEK_Books_1_to_9_v2131_WS28_Complete.zip) |
+| CYD · ESP32-2432S028R | [Download CYD (78.2 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v2.13.1/ECHOSEEK_Books_1_to_9_v2131_CYD_Complete.zip) |
+| Waveshare WS28 · ESP32-S3-Touch-LCD-2.8 | [Download WS28 (385.7 MiB)](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/download/v2.13.1/ECHOSEEK_Books_1_to_9_v2131_WS28_Complete.zip) |
 
 [Version 2.13.1 release notes](https://github.com/jheinrichk/ECHO-SEEK-CYD/releases/tag/v2.13.1)
 
@@ -85,11 +85,11 @@ A small speaker is needed for sound. One board is sufficient for solo play; each
 - [CYD: EchoSeek_Book1.ino](EchoSeek_Book1.ino)
 - [WS28: EchoSeek_WS28.ino](EchoSeek_WS28.ino)
 
-Both entry points are taken directly from the supplied v2.13.1 packages. Use the complete Arduino folder and microSD assets from the release to compile and play; the individual INO files alone are not complete sketches.
+Both entry points match the v2.13.1 packages. Use the complete Arduino folder and microSD assets from the release to compile and play; the individual INO files alone are not complete sketches.
 
 ## Installation
 
-1. Extract the complete ZIP matching your hardware. Read `00_START_HERE.txt` first, followed by `docs/WHAT_IS_NEW_v213.txt` and the other included build notes.
+1. Extract the complete ZIP matching your hardware. Read `00_START_HERE.txt` first, followed by `docs/GAME_GUIDE.txt`. WS28 online play is covered in `docs/ONLINE_TWO_PLAYER.txt`.
 2. Open the corresponding sketch in its complete `ARDUINO` subfolder using Arduino IDE 2.x and the Espressif ESP32 board package (3.3.x or 4.0.x).
 3. CYD: select ESP32 Dev Module, Huge APP (3MB No OTA/1MB SPIFFS) and TFT_eSPI 2.5.43. Keep the included `tft_setup.h` next to the INO.
 4. WS28: select ESP32S3 Dev Module, USB CDC On Boot enabled, 16MB flash, 16M Flash (3MB APP/9.9MB FATFS) and OPI PSRAM. No separate display library is needed.
