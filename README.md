@@ -2,7 +2,7 @@
 
 A family adventure and wireless multiplayer game for ESP32 CYD and Waveshare WS28 touchscreen boards. Play together on two handheld devices or explore the entire adventure on one.
 
-![Lantern Shoal in Book III: The Clockwork Coast](screenshots/07-lantern-shoal.png)
+![ECHO//SEEK: Atlas of Lost Lights — maps and arcade games from Books I–VI](screenshots/echo-seek-overview.webp)
 
 I originally developed ECHO//SEEK for my daughter and me to play together. It combines actual hide and seek, illustrated storytelling, cooperative exploration, puzzles, arcade games and creative messaging. The idea is to encourage curiosity, clever problem solving and cooperation while exploring the gaming and wireless capabilities of inexpensive ESP32 boards.
 
@@ -98,14 +98,32 @@ Both entry points match the v2.13.1 packages. Use the complete Arduino folder an
 
 ## Gameplay gallery
 
-| Ready to Play | Book III Library | Dad on a Story Card |
-| --- | --- | --- |
-| ![Ready to Play](screenshots/01-ready-to-play.png) | ![Book III Library](screenshots/02-book-iii-library.png) | ![Dad on a Story Card](screenshots/03-dad-on-a-story-card.png) |
-| Tide Catch | Frost Tunnel | Flight Trace |
-| ![Tide Catch](screenshots/04-tide-catch.png) | ![Frost Tunnel](screenshots/05-frost-tunnel.png) | ![Flight Trace](screenshots/06-flight-trace.png) |
-| Lantern Shoal | Thaw Crystal Run | Four Skies Tunnel |
-| ![Lantern Shoal](screenshots/07-lantern-shoal.png) | ![Thaw Crystal Run](screenshots/08-thaw-crystal-run.png) | ![Four Skies Tunnel](screenshots/09-four-skies-tunnel.png) |
-| Light Catch | Rope Dash | Explore the Map |
-| ![Light Catch](screenshots/10-light-catch.png) | ![Rope Dash](screenshots/11-rope-dash.png) | ![Explore the Map](screenshots/12-explore-the-map.png) |
+Screenshots from the supplied v2.4 overview (Books I–VI). The current release includes all nine books.
 
-Legacy gallery: version 1.4 · CYD and WS28 editions
+### Explore the maps
+
+| Book I · Willow Roots | Book II · Silverbank | Book III · Blossom Boardwalk |
+| --- | --- | --- |
+| ![Book I: Willow Roots](screenshots/map-01-book-i-willow-roots.png) | ![Book II: Silverbank](screenshots/map-02-book-ii-silverbank.png) | ![Book III: Blossom Boardwalk](screenshots/map-03-book-iii-blossom-boardwalk.png) |
+| Book IV · Viaduct Gate | Book V · Lift Court | Book VI · Gallery Door |
+| ![Book IV: Viaduct Gate](screenshots/map-04-book-iv-viaduct-gate.png) | ![Book V: Lift Court](screenshots/map-05-book-v-lift-court.png) | ![Book VI: Gallery Door](screenshots/map-06-book-vi-gallery-door.png) |
+| Book I · Canyon Rim | Book II · Lantern Shrine | Book III · Observatory Steps |
+| ![Book I: Canyon Rim](screenshots/map-07-book-i-canyon-rim.png) | ![Book II: Lantern Shrine](screenshots/map-08-book-ii-lantern-shrine.png) | ![Book III: Observatory Steps](screenshots/map-09-book-iii-observatory-steps.png) |
+| Book IV · Lift Landing | Book V · Letter Hall | Book VI · Brass Hall |
+| ![Book IV: Lift Landing](screenshots/map-10-book-iv-lift-landing.png) | ![Book V: Letter Hall](screenshots/map-11-book-v-letter-hall.png) | ![Book VI: Brass Hall](screenshots/map-12-book-vi-brass-hall.png) |
+
+### Arcade games
+
+| Book I · Rhythm Relay | Book III · Tide Catch | Book III · Frost Tunnel |
+| --- | --- | --- |
+| ![Book I: Rhythm Relay](screenshots/arcade-13-book-i-rhythm-relay.png) | ![Book III: Tide Catch](screenshots/arcade-14-book-iii-tide-catch.png) | ![Book III: Frost Tunnel](screenshots/arcade-15-book-iii-frost-tunnel.png) |
+| Book III · Lantern Shoal | Book II · Name Catch Finale | Book V · Four Skies Tunnel — Hyper Mode |
+| ![Book III: Lantern Shoal](screenshots/arcade-16-book-iii-lantern-shoal.png) | ![Book II: Name Catch Finale](screenshots/arcade-17-book-ii-name-catch-finale.png) | ![Book V: Four Skies Tunnel — Hyper Mode](screenshots/arcade-18-book-v-four-skies-tunnel-hyper-mode.png) |
+| Book III · Flight Trace | Book I · Gear Run | Book III · Thaw Crystal Run |
+| ![Book III: Flight Trace](screenshots/arcade-19-book-iii-flight-trace.png) | ![Book I: Gear Run](screenshots/arcade-20-book-i-gear-run.png) | ![Book III: Thaw Crystal Run](screenshots/arcade-21-book-iii-thaw-crystal-run.png) |
+| Book II · Echo Fishing | Book I · Quiet Between the Notes | Book V · Four Skies Tunnel |
+| ![Book II: Echo Fishing](screenshots/arcade-22-book-ii-echo-fishing.png) | ![Book I: Quiet Between the Notes](screenshots/arcade-23-book-i-quiet-between-the-notes.png) | ![Book V: Four Skies Tunnel](screenshots/arcade-24-book-v-four-skies-tunnel.png) |
+| Book VI · The Grove's Breath | Book II · Current Sort | Book III · Clockmaker's Accord |
+| ![Book VI: The Grove's Breath](screenshots/arcade-25-book-vi-the-groves-breath.png) | ![Book II: Current Sort](screenshots/arcade-26-book-ii-current-sort.png) | ![Book III: Clockmaker's Accord](screenshots/arcade-27-book-iii-clockmakers-accord.png) |
+| Book II · Memory Ferry | Book IV · Lumi's Bell | Book I · Lantern Dash — Ember Pipe (Smooth Wall) |
+| ![Book II: Memory Ferry](screenshots/arcade-28-book-ii-memory-ferry.png) | ![Book IV: Lumi's Bell](screenshots/arcade-29-book-iv-lumis-bell.png) | ![Book I: Lantern Dash — Ember Pipe (Smooth Wall)](screenshots/arcade-30-book-i-lantern-dash-ember-pipe-smooth-wall.png) |
